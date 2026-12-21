@@ -25,6 +25,6 @@ An external engine implements the Python `AttributionEngine` interface or indepe
 5. Offline stdio MCP for initial release; no cloud account, credentials or listener.
 6. Owner-controlled SQLite for reference persistence only. No SaaS authentication or shared tenant claim.
 7. Proposed permissive licensing stays gated pending owner rights and legal approval.
-8. A new private repository under the existing authenticated GitHub account; legal contributing entity remains unconfirmed.
+8. Standalone IVP repository under the existing authenticated GitHub account; Keith Institute designated contributor, with exact legal/signatory details separately verified before application submission.
 
 These decisions may change through the documented specification review process. Native provenance mappings to W3C PROV, OpenLineage or other standards need independent design review; present relations are conceptual, not certified mappings.

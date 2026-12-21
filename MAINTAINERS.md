@@ -1,7 +1,8 @@
 # Maintainers and contribution evidence
 
-- Proposed owner/steward: James Felton Keith (Keith Institute affiliation as supplied by owner).
-- Repository host account: @InclusionScore (authenticated existing GitHub account).
-- Implementation: agent-assisted initial development committed for owner review.
+- Founding steward and application contact: **James Felton Keith**, Keith Institute; jfk@jamesfeltonkeith.com.
+- Repository administration uses the existing **@InclusionScore** GitHub identity. Only this repository is IVP infrastructure; the hosting identity and other repositories are not contribution assets.
+- Initial implementation and release engineering are agent-assisted under the owner's direction. See the public commit history; this is not independent human adoption.
+- Explicit ongoing human technical-maintainer/security-monitoring commitment is being confirmed before AAIF submission. Steward appointment alone is not represented as satisfying active maintainer requirements. No additional maintainers, TC sponsor or unaffiliated contributors are claimed.
 
-No external maintainer, TC sponsor, advisory board or community contributor has been recruited/confirmed. Owner must confirm who will actively maintain the public project, sign releases and respond to security reports. Contribution evidence is the repository commit history; a development commit is not independent human maintainer adoption.
+The project intends to grow its contributor base through public issues, reproducible conformance cases, transparent normative discussions and the committer path in GOVERNANCE.md. A human maintainer reviews releases and security reports; agents may assist but cannot self-certify ownership, independent review or ongoing human commitments. No guaranteed response SLA is advertised until its responsible human confirms it.

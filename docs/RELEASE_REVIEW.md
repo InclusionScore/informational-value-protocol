@@ -1,31 +1,27 @@
-# Initial release review
+# Public-release review — December 21, 2026
 
-Status: private candidate, not public/open-source release or independent audit.
+## IP and ownership boundary
 
-## Intellectual-property boundary
+All implementation was newly authored in this standalone directory under the owner's direction. No private IVE repository, archives, equations, calibration, research papers, datasets or credentials were read/copied. Public concepts and owner-supplied vocabulary informed the interface only. No cross-product imports, databases, authentication, hosting or production adapters exist. Examples contain synthetic records and static mock assertions.
 
-All implementation files were newly authored in this standalone directory. No private IVE repository, archive, equations, calibration, research papers, dataset or credentials were read/copied. Public financial-intelligence concepts and owner-provided context informed vocabulary only. There are no private-product imports, shared databases, auth/hosting links or production adapters. Examples contain synthetic UUIDs/actors/amounts; public business contact information appears only in the private application draft. A private-repository push is not publication or acceptance of a license.
+The owner expressly approved Apache-2.0 activation and public visibility after final checks. LICENSE/NOTICE apply to newly authored IVP; standard Apache terms are not modified. Proprietary IVE, preexisting Keith Institute IP, InclusionScore assets and unrelated accounts/sites are excluded from the contribution, as recorded in docs/aaif/ASSET_SCOPE.md. Repository administration under @InclusionScore is a hosting fact, not proof of corporate assignment or authority. Final corporate rights/signatory confirmation remains an AAIF submission gate.
 
-Static review checks tracked-candidate text for common credential patterns, private implementation paths and cross-product imports. Those checks cannot establish worldwide IP clearance. Owner/legal confirmation of authorship/rights, contributor entity, name/trademark availability, Apache-2.0 grant and LF asset/charter terms remains outstanding. Do not claim this has been legally cleared, patented, validated as an economic standard or accepted by AAIF.
+Static scans cover candidate files and reachable Git blobs for common credential patterns. Implementation scans reject private local paths and cross-product imports. Manual review covered all source modules, schemas, synthetic examples, repository file inventory and commit history. No proprietary algorithms, datasets or credential matches found. This is not a worldwide IP/trademark clearance opinion or independent legal audit; no registered trademark or patent claim is made.
 
-## Security review
+## Security and reproducibility
 
-Tests exercise malformed and oversized input, cycles/dangling references, revision conflicts, privacy-sensitive extra fields, unknown/null monetary states, accounting boundaries, MCP lifecycle and closed tool arguments. The reference MCP server has no network listener, source fetch, filesystem tool or private-engine executor. SQLite is a local operator-selected store, not a remotely accessible database. A real stdio subprocess client exercises discovery and all three tools.
+75 automated tests pass locally. Deterministic multi-process demo output matches the checked-in synthetic fixture byte for byte. Independent stdio client exercises initialization, discovery and all three MCP tools. Fresh-wheel installation validates an example and passes the same MCP smoke test. Wheel/sdist contain LICENSE/NOTICE, five schemas and no proposed-license remnants. No source code or example financial semantics changed during release finalization.
 
-Findings addressed during development:
+Implemented: bounded JSON/depth/node/string inputs, duplicate/non-finite rejection, schema and referential/cycle constraints, explicit unknown amounts, accounting-state boundaries, strict MCP arguments/lifecycle, no remote URL fetch or shell/filesystem tool, parameterized local SQLite and 0600 permissions/symlink rejection. Source locators and issuer identities remain unauthenticated assertions. There is no network service, production tenancy, tamper-proof store, cryptographic provenance guarantee or legal/financial truth verification. A trusted operator controls the local database and its directory. Host budgets/producer authentication are separate deployment responsibilities.
 
-- The local Python installation shipped an old build frontend; toolchain dependencies were isolated/pinned in the project virtual environment, leaving system Python unchanged.
-- Initial source packaging omitted demo/documentation; MANIFEST.in now includes the source-release materials. Wheel schema data and fresh installation are separately checked.
-- Large direct Python strings could be serialized before the byte bound; an early scalar-size check now rejects them.
+The dependency audit file records no OSV matches for the six pinned runtime versions at its stated query time; not a Python interpreter/build-chain/source audit. Local host Python3.9 is legacy; public CI uses supported Python3.11/3.12. No independent MCP host certification or OpenSSF badge is claimed. Private vulnerability reporting is configured separately and verified before completion; SECURITY.md provides the owner-approved business email fallback without promising an unconfirmed SLA.
 
-OSV dependency-audit.json records the actual date, versions and response: no advisory matches for the six pinned runtime dependency versions at that query. This is not a source audit, a guarantee, or a scan of the Python interpreter/build chain. Local tests used Python3.9.6, a legacy host interpreter; a patched supported interpreter/platform matrix and independent MCP host review remain required before production use. No paid scanner was activated.
+## Delivery and cost controls
 
-Residual limits: actors/rights/economic assertions are unauthenticated claims; no cryptographic tamper evidence or identity binding. Pseudonyms can be reidentified through metadata. An operator can edit the local database directly. Money/source validity, legal rights and causal attribution require independent evidence and governance. Host-side time/total-call/storage budgets remain the deployer's responsibility. No production multi-tenant/remote security claim.
+Public CI uses official actions pinned to API-verified commit SHAs, public Linux runners, two Python versions, read-only token permissions, no secrets, no deployment, ten-minute job timeouts and seven-day artifacts. Repository public visibility is explicitly authorized. Existing CLI credential lacks workflow scope; use the authenticated GitHub web editor to commit the workflow, without changing credentials. Repository issues/PR contribution templates do not grant commit access. No branch-protection enforcement or external reviewer is claimed unless actually configured and verified.
 
-## Unsupported-claim review
+No package-registry upload, private engine deployment, paid runner, new account, membership or subscription is authorized. Additional recurring cost: $0. Public licensing/copies cannot reliably be recalled; retain Git history and use transparent corrections.
 
-README, specification and application consistently separate implemented payload validation/lineage from planned interoperability/adoption. Demo agents are deterministic processes, not external AI models. Mock engines supply static hypothetical fixtures, not IVE valuations. Formal AAIF submission, public licensing, public CI, package registry publication, external adoption, confirmed sponsors and independent maintainers are not claimed. All27 official form fields are addressed; unresolved mandatory legal fields are explicitly flagged, not invented.
+## AAIF scope
 
-## Release gate
-
-Owner must approve exact commit, new-code rights/licensing and public visibility before publication. An authorized signatory must separately decide contact disclosure, contributing legal entity, IVP-specific assets/trademark transfer and LF charter. Private IVE/media/personal accounts are excluded. Public source availability, an active human maintainer, security contact and public validation/contribution evidence remain admission gaps. No AAIF issue, agreement or paid service has been submitted/activated.
+All 27 current official fields are answered in application-fields.json/APPLICATION.md. Legal entity/signatory and explicit human maintenance commitment are pending; submission must wait for those actual facts. Conditional IVP-only transfer and in-principle charter adoption are owner-approved, not executed agreements. Foundation votes/legal execution/onboarding occur after intake. No acceptance, sponsorship, external interest or adoption is fabricated.

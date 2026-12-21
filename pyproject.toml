@@ -5,6 +5,8 @@ build-backend = "setuptools.build_meta"
 name = "informational-value-protocol"
 version = "0.1.0a1"
 description = "Engine-neutral informational provenance and economic assertion interchange"
+readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.9"
 dependencies = ["jsonschema==4.25.1"]
 [project.scripts]
@@ -14,3 +16,8 @@ ivp-mcp = "ivp.mcp:main"
 where = ["src"]
 [tool.setuptools.package-data]
 ivp = ["schemas/*.json"]
+
+[project.urls]
+Repository = "https://github.com/InclusionScore/informational-value-protocol"
+Issues = "https://github.com/InclusionScore/informational-value-protocol/issues"
+Documentation = "https://github.com/InclusionScore/informational-value-protocol/blob/main/SPECIFICATION.md"

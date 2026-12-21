@@ -1,0 +1,11 @@
+name: Bug report
+description: Reproducible IVP problem (no private data or security disclosures)
+body:
+  - type: markdown
+    attributes:
+      value: Report vulnerabilities privately using SECURITY.md. Use synthetic data only; never include proprietary IVE material or credentials.
+  - type: textarea
+    attributes:
+      label: Version, minimal reproduction and expected/actual behavior
+    validations:
+      required: true

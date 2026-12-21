@@ -1,6 +1,14 @@
 # Security policy and threat model
 
-0.1.0a1 is an experimental private candidate, not production-hardened or independently audited. Use synthetic/public records for evaluation. Report suspected issues privately to the repository owner; a separate security mailbox and public vulnerability-reporting workflow must be confirmed before public launch. Do not post secrets in issues. No response SLA is promised yet.
+0.1.0a1 is experimental, not production-hardened or independently audited. Use synthetic/public records for evaluation.
+
+## Reporting a vulnerability
+
+Use GitHub's private vulnerability reporting at https://github.com/InclusionScore/informational-value-protocol/security/advisories/new when available. If unavailable, email **jfk@jamesfeltonkeith.com** with subject `IVP security report`. This is the owner-approved application contact, not a separately provisioned mailbox. Human monitoring commitment is recorded in MAINTAINERS.md; no guaranteed response SLA is promised.
+
+Include the affected version, a minimal synthetic reproduction, impact and suggested mitigation. Do not send passwords, personal datasets or private IVE material. Avoid public disclosure of an unpatched vulnerability; coordinate disclosure with the steward. Supported reporting scope is the latest experimental IVP release and main branch. No bug bounty, payment or production support is offered.
+
+## Threat model
 
 Trust boundaries: untrusted producer -> bounded JSON/schema/semantic validator -> local consumer; MCP host -> stdio process; operator -> owner-only SQLite file. Treat source text, labels and assumptions as data, never model instructions or executable code.
 

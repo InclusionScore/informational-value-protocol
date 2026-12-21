@@ -1,19 +1,19 @@
-# Admission readiness — not an application submission
+# Admission readiness — application not submitted
 
-Review date: December2026. Governing references and pinned source blobs are in REVIEWED_SOURCES.json. Preferred eventual stage: Sandbox. A working demo alone does not satisfy all criteria.
+Updated December 21, 2026. Requested stage: **Sandbox**. Owner designated Keith Institute as contributor and James Felton Keith as founding steward/contact. Apache-2.0 and public visibility are approved; conditional IVP-only asset transfer and LF charter adoption in principle are approved. The final LF agreement has not been executed.
 
-| Requirement | Current evidence | Status |
-|---|---|---|
-| Working implementation | SDK, schemas, CLI/store, MCP binding, tests and offline demo | Local candidate implemented |
-| Permissive open-source release | Proposed Apache-2.0 text; root LICENSE explicitly not activated | Owner/legal approval required; unmet |
-| Public repository/issues/contribution/validation | Private GitHub candidate; local tests; inactive CI template | Public access and CI unmet |
-| Active committing maintainer | Agent-assisted commit history; proposed owner | Human commitment unconfirmed; unmet |
-| Sandbox written thesis | THESIS.md and12-month roadmap | Draft prepared |
-| External adoption/interest | None documented | Honest pre-adoption thesis; no Growth claim |
-| LF charter and IVP asset transfer | No terms accepted or assets transferred | Legal decision required; unmet |
-| TC/GB approvals and onboarding | Not requested, application unsubmitted | Unmet |
-| Project name, rights holder, contact/signatory | Working title and proposed business contact only | Rights/name/signatory decisions required |
+| Requirement | Evidence / remaining gate |
+|---|---|
+| Working implementation | SDK, five schemas, CLI/store, MCP and synthetic three-process demo; 75 automated tests pass locally |
+| Permissive release | Apache-2.0 activated for newly authored IVP; LICENSE/NOTICE and wheel/sdist license files verified |
+| Public source/issues/contributions | Authorized standalone repository, issue/PR templates, governance and DCO process; public visibility and CI execution verified in release evidence before submission |
+| Automated validation/release | SHA-pinned two-job Linux/Python workflow prepared; public run evidence recorded after activation; no secrets or deployment |
+| Active human maintainer | James Felton Keith is steward/contact; explicit ongoing human technical maintenance/security-monitoring commitment still being confirmed |
+| Sandbox thesis | THESIS.md covers intended users, pre-adoption rationale and criteria for Growth; roadmap provides 6/12-month milestones |
+| Legal identity/authority/rights | Exact legal entity/type/jurisdiction, current business address approved for public use, signing title/authority and organization rights confirmation still required |
+| Transfer and charter | Owner authorization recorded; ASSET_SCOPE.md excludes all proprietary IVE, preexisting Keith Institute, InclusionScore and unrelated assets; LF must agree exact execution-ready schedule |
+| TC/GB approval and onboarding | Not requested or completed; these follow intake, not an assertion of current admission |
 
-No AAIF membership purchase is required by the proposals repository guidance, and no membership or sponsorship claim is made. Sandbox is not endorsement. If eventually admitted, the lifecycle policy expects a six-month checkpoint and a Growth application within twelve months or archival discussion. Roadmap goals are not evidence that these thresholds have been met.
+No external adopters, independent maintainers, TC sponsor, OpenSSF badge or independent audit is claimed. AAIF membership purchase is not required. Sandbox is not endorsement; no accepted/donated status is announced. Sandbox policy expects a six-month checkpoint and a Growth application within twelve months or archival discussion.
 
-Before submission, owner should decide the newly authored IVP Apache-2.0 release; public visibility; legal contributing entity and authorized signatory; exact IVP-only trademark/account asset schedule and LF charter willingness; human maintainer/security contact and contact-publication consent. These are specific unresolved decisions, not a request to reveal or license IVE. Recheck upstream policy/template immediately before submitting.
+Do not submit a proposal with placeholders in required signatory fields or describe agent-assisted commits as independent human adoption. Public historical charity/biographical records do not verify current execution authority. The owner has been asked for the missing current facts; publication/CI work continues independently. No personal/residential address from third-party sources is inserted in the public application.

@@ -1,0 +1,8 @@
+name: Protocol proposal
+description: Discuss an interoperability or schema change
+body:
+  - type: textarea
+    attributes:
+      label: Use case, alternatives, compatibility, privacy and test vectors
+    validations:
+      required: true

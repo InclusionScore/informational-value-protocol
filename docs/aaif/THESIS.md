@@ -12,4 +12,4 @@ No external adopters, interest letters, TC sponsor or independent contributors a
 
 Growth would require two unaffiliated organizations using IVP in production, contribution activity across at least two organizations over six months, named committers and a growth plan accepted by a TC sponsor, with the foundation's approvals. We will seek an independent implementation, public conformance vectors and documented pilot failures before making stronger claims. If the need is better served as a profile of another project, the specification should converge rather than invent an unnecessary competing standard.
 
-Publication, permissive licensing, a confirmed maintaining team, name/rights clearance and legal willingness to transfer IVP-specific assets remain prerequisites. This private draft neither applies to AAIF nor accepts LF agreements.
+The owner has approved public release, Apache-2.0 licensing, a Sandbox application, IVP-only asset transfer upon acceptance and LF charter adoption in principle. A documented human maintenance commitment and verified legal/signatory details remain submission gates. No foundation agreement is executed or admission claimed.

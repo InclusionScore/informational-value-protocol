@@ -1,6 +1,6 @@
-# AAIF project proposal — owner-review draft, NOT SUBMITTED
+# AAIF project proposal — release-finalization draft, NOT SUBMITTED
 
-All27 official form fields are addressed below. Unverified legal details and unmet readiness gates are explicitly unresolved, not filled with invented information. Required transfer checkbox remains unchecked. Template blob dad215d9ddf2ecc41a5480edd89b9ac063eeb9df.
+All 27 official template fields are answered. Required legal/signatory and human-maintainer facts must be verified before submission. Owner authorization for Apache-2.0, public visibility, IVP-only conditional transfer and in-principle charter adoption is recorded; no agreement is executed.
 
 ## Project Name
 
@@ -12,7 +12,7 @@ IVP is a new experimental interchange protocol for human/agent informational con
 
 ## Preferred Lifecycle Stage
 
-Sandbox — intended target after public release, permissive-license activation and outstanding owner/legal/maintainer decisions. IVP is not currently admitted or ready to represent those gates as met.
+Sandbox. Requested by Keith Institute; no admission or endorsement claimed.
 
 ## Alignment with AAIF Mission
 
@@ -32,27 +32,27 @@ None identified or contacted. No sponsor endorsement or mentorship commitment cl
 
 ## GitHub Repository URL
 
-https://github.com/InclusionScore/informational-value-protocol — private preparation repository; public access is pending explicit owner publication approval.
+https://github.com/InclusionScore/informational-value-protocol
 
 ## License
 
-Apache License2.0 is proposed in LICENSE.proposed, not activated. The preparation copy is not yet an OSI-permissively released project. Root LICENSE states this restriction. Owner rights confirmation and public licensing approval are outstanding; proprietary IVE material is excluded.
+Apache License 2.0, activated with explicit owner approval December 21, 2026 for newly authored IVP code, specifications and synthetic examples. See https://github.com/InclusionScore/informational-value-protocol/blob/main/LICENSE and NOTICE. Proprietary IVE and unrelated material are excluded and were not imported.
 
 ## Governance Model
 
-Preparation-stage owner stewardship with a proposed transparent maintainer/RFC process. Normative changes require discussion, compatibility/security analysis and recorded rationale; additional independent reviewers/committers are sought. Single-maintainer limitations are explicit. No existing multi-organization governing body. https://github.com/InclusionScore/informational-value-protocol/blob/main/GOVERNANCE.md. LF charter/IP terms and IVP-specific asset transfer require owner/legal approval; no agreement executed.
+Founding stewardship by James Felton Keith for Keith Institute; public issue/PR and RFC process with recorded decisions, conflicts and committer criteria. Single-steward and agent-assisted development limitations are explicit. See https://github.com/InclusionScore/informational-value-protocol/blob/main/GOVERNANCE.md. Owner agrees in principle to the LF technical charter and IVP-specific transfer upon acceptance; no agreement executed.
 
 ## CI/CD & Release Workflow
 
-Implemented: local unittest suite, reproducible demo, MCP subprocess wire smoke test, offline secret/import/proposal checks, dependency inventory and Python wheel/sdist build. Proposed GitHub Actions workflow template is inactive, so no public CI run or remote release automation is claimed. Releases are owner-reviewed pre-release tags and built artifacts; no package registry publication or deployment yet. Planned: public Linux/Python matrix checks and independent host tests after approval. See https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/RELEASE.md.
+Local automated tests, deterministic three-process demonstration, independent stdio MCP wire smoke tests, bounded static secret/IP checks, dependency inventory and wheel/sdist packaging are implemented. A SHA-pinned GitHub Actions workflow has been prepared for activation with two public Linux/Python jobs, read-only permissions, no secrets or deployment, and seven-day build artifacts. Public execution result will be recorded before submission. Releases use reviewed pre-release tags and attached wheel/sdist/checksums; no PyPI upload or paid services. https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/RELEASE.md
 
 ## Public-Facing Contribution Process for Specifications
 
-CONTRIBUTING.md describes issues, pull requests, seven-day normative discussion, versioned breaking changes and proposed DCO sign-off. It is currently a private preparation process; public participation cannot occur until the repository/license gates are resolved. https://github.com/InclusionScore/informational-value-protocol/blob/main/CONTRIBUTING.md. No public external contributions claimed.
+Issues and pull requests, Apache-2.0 contribution terms, own DCO 1.1 sign-off, AI-assistance disclosure, reproducible tests, seven-day normative discussion and versioned breaking changes. Maintainers record single-maintainer review exceptions. No external contributions claimed. https://github.com/InclusionScore/informational-value-protocol/blob/main/CONTRIBUTING.md
 
 ## Publicly Accessible Issue Tracker
 
-https://github.com/InclusionScore/informational-value-protocol/issues — exists with the private repository but is not publicly accessible yet. Public visibility is an unmet admission requirement pending owner approval.
+https://github.com/InclusionScore/informational-value-protocol/issues
 
 ## External Project Dependencies
 
@@ -60,15 +60,15 @@ Runtime: Python standard library (PSF license), jsonschema4.25.1 (MIT), attrs (M
 
 ## Maintainers & Contributors
 
-Proposed owner/steward: James Felton Keith, Keith Institute affiliation supplied by owner. Hosting account: @InclusionScore. Initial implementation is agent-assisted work prepared for owner review; commit history is at https://github.com/InclusionScore/informational-value-protocol/commits/main. No independent contributors or active human maintainer commitment are documented yet. Owner must confirm maintenance/security responsibility before claiming this criterion met. See https://github.com/InclusionScore/informational-value-protocol/blob/main/MAINTAINERS.md.
+Founding steward and application contact: James Felton Keith, Keith Institute. Repository administrative account: @InclusionScore; initial commits and release engineering are agent-assisted under owner direction, not independent human adoption. Explicit ongoing human technical-maintainer/security-monitoring commitment is pending confirmation before submission. No additional maintainers, unaffiliated contributors or sponsor are claimed. https://github.com/InclusionScore/informational-value-protocol/blob/main/MAINTAINERS.md; https://github.com/InclusionScore/informational-value-protocol/commits/main
 
 ## Leadership Team & Decision Process
 
-James Felton Keith is the proposed owner/steward; legal role requires confirmation. Owner reserves release, licensing, appointments, access, transfer and expenditure decisions. Technical proposals use documented discussion and rationale, with conflict disclosure and independent review sought. No fictitious TSC, appointed reviewers or external organization support. Governance remains provisional pending public community formation and any LF charter.
+James Felton Keith is the owner-designated founding steward and application contact for Keith Institute. Technical changes follow public issues/PRs and documented rationale; owner reserves legal, expenditure, appointment/access and material licensing decisions. No TSC or independent committee is claimed. Exact corporate signing title/authority remains a required pre-submission verification.
 
 ## Lifecycle Stage Evidence
 
-https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/aaif/THESIS.md provides the Sandbox pre-adoption case and concrete intended users; https://github.com/InclusionScore/informational-value-protocol/blob/main/ROADMAP.md sets12-month milestones. Working local implementation and tests exist. Unmet: public permissive release, public issue/CI access, confirmed actively maintaining human(s), owner-approved LF charter/asset-transfer position and foundation votes/onboarding. No claim to Growth: zero unaffiliated production adopters and no multi-organization six-month contribution history.
+https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/aaif/THESIS.md provides the Sandbox pre-adoption case and intended users; https://github.com/InclusionScore/informational-value-protocol/blob/main/ROADMAP.md sets 12-month milestones. Working implementation, tests and synthetic demo exist; Apache-2.0/public release authorized. Human-maintainer commitment, final public CI evidence and legal/signatory details are being verified before submission. No unaffiliated production adoption or Growth-stage multi-organization history is claimed. TC/GB votes, legal execution and onboarding are admission steps not yet completed.
 
 ## Security
 
@@ -76,11 +76,11 @@ Strict bounded JSON/schema/semantic validation, duplicate-key/non-finite rejecti
 
 ## Website URL
 
-https://github.com/InclusionScore/informational-value-protocol (proposed initial documentation home; private now). No standalone public website deployed. data.jamesfeltonkeith.com is background public research, not IVP hosting or adoption evidence.
+https://github.com/InclusionScore/informational-value-protocol (project documentation home; no separate hosted website or database).
 
 ## Documented Governance Practices (if any)
 
-https://github.com/InclusionScore/informational-value-protocol/blob/main/GOVERNANCE.md; https://github.com/InclusionScore/informational-value-protocol/blob/main/CONTRIBUTING.md; https://github.com/InclusionScore/informational-value-protocol/blob/main/CODE_OF_CONDUCT.md; https://github.com/InclusionScore/informational-value-protocol/blob/main/MAINTAINERS.md. Documents are implemented as private proposals; open governance in practice and independent maintainership are not established.
+https://github.com/InclusionScore/informational-value-protocol/blob/main/GOVERNANCE.md; https://github.com/InclusionScore/informational-value-protocol/blob/main/CONTRIBUTING.md; https://github.com/InclusionScore/informational-value-protocol/blob/main/CODE_OF_CONDUCT.md; https://github.com/InclusionScore/informational-value-protocol/blob/main/MAINTAINERS.md. Open participation is documented; independent community governance is not claimed.
 
 ## Links to Social Media Accounts
 
@@ -88,9 +88,9 @@ No IVP-specific social accounts exist. Existing personal/publication accounts ar
 
 ## Trademark and accounts
 
-- [ ] If the project is accepted, I agree to transfer all project trademarks and accounts to the Linux Foundation under the contribution agreement.
+- [x] If the project is accepted, I agree to transfer all project trademarks and accounts to the Linux Foundation under the contribution agreement.
 
-NOT ACCEPTED. Requires explicit owner/legal decision on IVP-specific marks/accounts, technical charter and exact asset schedule. No personal, IVE or YDTW assets are included. Do not submit this mandatory checkbox until the authorized signatory decides.
+Owner authorization is explicitly limited to IVP-specific project marks and assets. See https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/aaif/ASSET_SCOPE.md. No proprietary IVE, preexisting Keith Institute IP, InclusionScore assets, hosting identity, unrelated website or personal account is offered. Exact scope remains subject to an execution-ready LF agreement; no agreement signed or transfer completed.
 
 ## Details of Existing Financial Sponsorship
 
@@ -98,16 +98,17 @@ No external financial sponsorship, grants, customer financing or foundation fund
 
 ## Infrastructure Needs or Requests
 
-Initial release runs locally without hosted services. No paid infrastructure requested. Public repository/issue/CI infrastructure could be considered only after owner approval and within free allowances; no foundation resource commitment presumed. No production hosting/database/authentication shared with IVE or YDTW.
+Local reference implementation; free public GitHub repository/issues and bounded standard Linux CI only. No paid membership, runner, hosting, model API or infrastructure requested/authorized. No shared source, database, authentication or hosting with IVE or YDTW. Future foundation resources require separate allocation, not presumed by this application.
 
 ## Additional Information
 
-Private review candidate only; application not submitted and no AAIF acceptance or donation announced. Proprietary algorithms/calibration/private research/data/credentials are excluded. Protocol validation checks declared structure, not economic truth or legal rights. Public naming/trademark clearance, legal entity, rights and maintainers remain unresolved. Roadmap distinguishes implemented local tools from planned independent interoperability/adoption.
+New experimental engine-neutral project, no AAIF acceptance/donation announced. Initial implementation is agent-assisted and uses synthetic data only. Proprietary IVE algorithms, calibrations, datasets, private research and unrelated IP are absent. Validation tests declared structure, not economic truth, ownership or entitlement. Newly authored IVP public Apache-2.0 release approved by the owner; public CI/security-reporting evidence and legal/human-maintainer facts are finalized before filing. No external adoption, OpenSSF badge, independent audit or paid support claimed.
 
 ## Application contact name(s) and email(s)
 
-Proposed application contact: James Felton Keith — jfk@jamesfeltonkeith.com (business address supplied by owner). Confirm consent to publish contact details before submitting a public issue; no communication has been sent.
+James Felton Keith — jfk@jamesfeltonkeith.com; founding steward and application contact, Keith Institute. Contact disclosure expressly authorized by the owner.
 
 ## Contributing or sponsoring entity signatory information
 
-NOT PROVIDED / OWNER CONFIRMATION REQUIRED. Keith Institute is the intended project affiliation, but exact legal entity name, registered address, entity type/jurisdiction, authorized signatory name/title and execution email have not been verified. @InclusionScore repository hosting is not proof of legal ownership. If contributing as individuals instead, confirm name, country and email for each rights holder. No signature or transfer authority is presumed.
+Contributing organization: Keith Institute. REQUIRED BEFORE SUBMISSION: owner confirmation of exact legal name, business address approved for public disclosure, entity type/jurisdiction, authorized signatory title/authority and rights to newly authored IVP. James Felton Keith is designated application contact; that alone does not verify corporate execution authority. Email: jfk@jamesfeltonkeith.com. No historical third-party address or legal status is asserted as current.
+
