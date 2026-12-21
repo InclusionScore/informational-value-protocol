@@ -1,6 +1,6 @@
-# AAIF project proposal — release-finalization draft, NOT SUBMITTED
+# AAIF project proposal — public application draft, NOT SUBMITTED
 
-All 27 official template fields are answered. Required legal/signatory and human-maintainer facts must be verified before submission. Owner authorization for Apache-2.0, public visibility, IVP-only conditional transfer and in-principle charter adoption is recorded; no agreement is executed.
+All 27 official template fields are answered. Public Apache-2.0 release, CI and private security reporting are verified. Exact legal/signatory information and an explicit human-maintainer commitment remain required before filing.
 
 ## Project Name
 
@@ -44,7 +44,7 @@ Founding stewardship by James Felton Keith for Keith Institute; public issue/PR 
 
 ## CI/CD & Release Workflow
 
-Local automated tests, deterministic three-process demonstration, independent stdio MCP wire smoke tests, bounded static secret/IP checks, dependency inventory and wheel/sdist packaging are implemented. A SHA-pinned GitHub Actions workflow has been prepared for activation with two public Linux/Python jobs, read-only permissions, no secrets or deployment, and seven-day build artifacts. Public execution result will be recorded before submission. Releases use reviewed pre-release tags and attached wheel/sdist/checksums; no PyPI upload or paid services. https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/RELEASE.md
+Public GitHub Actions runs on main pushes, pull requests and manual dispatch: pinned official action SHAs, Linux/Python3.11 and3.12, read-only token, no secrets/deployment, ten-minute job timeouts and seven-day artifacts. Both jobs pass the 75-test suite, deterministic three-process fixture comparison, independent stdio MCP tool smoke test, static release checks and wheel/sdist build. Verified run: https://github.com/InclusionScore/informational-value-protocol/actions/runs/50841130013. Local fresh-wheel CLI/MCP smoke tests also pass. Releases use annotated experimental tags with wheel/sdist/checksums; no PyPI upload or automatic deployment. https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/RELEASE.md
 
 ## Public-Facing Contribution Process for Specifications
 
@@ -68,7 +68,7 @@ James Felton Keith is the owner-designated founding steward and application cont
 
 ## Lifecycle Stage Evidence
 
-https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/aaif/THESIS.md provides the Sandbox pre-adoption case and intended users; https://github.com/InclusionScore/informational-value-protocol/blob/main/ROADMAP.md sets 12-month milestones. Working implementation, tests and synthetic demo exist; Apache-2.0/public release authorized. Human-maintainer commitment, final public CI evidence and legal/signatory details are being verified before submission. No unaffiliated production adoption or Growth-stage multi-organization history is claimed. TC/GB votes, legal execution and onboarding are admission steps not yet completed.
+https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/aaif/THESIS.md provides the Sandbox pre-adoption case and intended users; https://github.com/InclusionScore/informational-value-protocol/blob/main/ROADMAP.md sets 12-month milestones. Working implementation, tests and synthetic demo exist; Apache-2.0/public release authorized. Human-maintainer commitment and legal/signatory details are being verified before submission. No unaffiliated production adoption or Growth-stage multi-organization history is claimed. TC/GB votes, legal execution and onboarding are admission steps not yet completed.
 
 ## Security
 
@@ -102,7 +102,7 @@ Local reference implementation; free public GitHub repository/issues and bounded
 
 ## Additional Information
 
-New experimental engine-neutral project, no AAIF acceptance/donation announced. Initial implementation is agent-assisted and uses synthetic data only. Proprietary IVE algorithms, calibrations, datasets, private research and unrelated IP are absent. Validation tests declared structure, not economic truth, ownership or entitlement. Newly authored IVP public Apache-2.0 release approved by the owner; public CI/security-reporting evidence and legal/human-maintainer facts are finalized before filing. No external adoption, OpenSSF badge, independent audit or paid support claimed.
+New experimental engine-neutral project, no AAIF acceptance/donation announced. Initial implementation is agent-assisted and uses synthetic data only. Proprietary IVE algorithms, calibrations, datasets, private research and unrelated IP are absent. Validation tests declared structure, not economic truth, ownership or entitlement. Newly authored IVP public Apache-2.0 release approved by the owner; public CI and private vulnerability reporting are verified. Legal/signatory and human-maintainer facts still require confirmation before filing. No external adoption, OpenSSF badge, independent audit or paid support claimed.
 
 ## Application contact name(s) and email(s)
 

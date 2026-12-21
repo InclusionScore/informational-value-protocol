@@ -6,8 +6,8 @@ Updated December 21, 2026. Requested stage: **Sandbox**. Owner designated Keith 
 |---|---|
 | Working implementation | SDK, five schemas, CLI/store, MCP and synthetic three-process demo; 75 automated tests pass locally |
 | Permissive release | Apache-2.0 activated for newly authored IVP; LICENSE/NOTICE and wheel/sdist license files verified |
-| Public source/issues/contributions | Authorized standalone repository, issue/PR templates, governance and DCO process; public visibility and CI execution verified in release evidence before submission |
-| Automated validation/release | SHA-pinned two-job Linux/Python workflow prepared; public run evidence recorded after activation; no secrets or deployment |
+| Public source/issues/contributions | Authorized standalone repository, issue/PR templates, governance and DCO process; unauthenticated HTTP200 verified; public CI run https://github.com/InclusionScore/informational-value-protocol/actions/runs/50841130013 passes |
+| Automated validation/release | Active SHA-pinned Linux/Python3.11/3.12 workflow; both jobs pass, with build artifacts; no secrets or deployment |
 | Active human maintainer | James Felton Keith is steward/contact; explicit ongoing human technical maintenance/security-monitoring commitment still being confirmed |
 | Sandbox thesis | THESIS.md covers intended users, pre-adoption rationale and criteria for Growth; roadmap provides 6/12-month milestones |
 | Legal identity/authority/rights | Exact legal entity/type/jurisdiction, current business address approved for public use, signing title/authority and organization rights confirmation still required |

@@ -13,5 +13,6 @@
   ],
   "fresh_wheel_install": "passed CLI validation and all three MCP tools in new virtual environment",
   "schema_files_in_wheel": 5,
-  "sdist_demo_and_application": "present"
+  "sdist_demo_and_application": "present",
+  "scope": "Historical private candidate artifacts before Apache-2.0/public-release changes. Not current release checksums; use SHA256SUMS attached to the public GitHub release."
 }

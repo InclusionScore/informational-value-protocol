@@ -1,4 +1,4 @@
-include README.md SPECIFICATION.md ARCHITECTURE.md PRIVACY.md SECURITY.md GOVERNANCE.md CONTRIBUTING.md MAINTAINERS.md CODE_OF_CONDUCT.md ROADMAP.md LICENSE NOTICE
+include README.md SPECIFICATION.md ARCHITECTURE.md PRIVACY.md SECURITY.md GOVERNANCE.md CONTRIBUTING.md MAINTAINERS.md CODE_OF_CONDUCT.md ROADMAP.md CHANGELOG.md LICENSE NOTICE
 include requirements-runtime.lock requirements-dev.lock dependency-inventory.json
 recursive-include src/ivp *.py *.json
 recursive-include demo *.py
