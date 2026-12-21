@@ -1,0 +1,15 @@
+{
+  "measured_at": "2026-12-21T15:37:38.849438+00:00",
+  "test_wall_seconds": 0.8632,
+  "test_exit_code": 0,
+  "child_max_rss_bytes_on_macos": 25329664,
+  "incremental_recurring_cost_usd": 0,
+  "purchases": [],
+  "cloud_deployments": 0,
+  "hosted_model_calls": 0,
+  "github_actions_runs": 0,
+  "notes": [
+    "RSS is child high-water mark in this measurement process, not cumulative machine usage.",
+    "Public-policy/package downloads used existing network; provider-internal bytes/costs unmetered."
+  ]
+}

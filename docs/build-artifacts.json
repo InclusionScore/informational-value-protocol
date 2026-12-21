@@ -1,0 +1,17 @@
+{
+  "artifacts": [
+    {
+      "path": "dist/informational_value_protocol-0.1.0a1-py3-none-any.whl",
+      "bytes": 16560,
+      "sha256": "a44e16d964d9dad2e7d8a521f330135e4a7907b3f5d0fad1fa443d9ceb64a912"
+    },
+    {
+      "path": "dist/informational_value_protocol-0.1.0a1.tar.gz",
+      "bytes": 43906,
+      "sha256": "ab447aca4ba8341c464a43c0205fdec30d4b4815776606bc4588396b723f68d6"
+    }
+  ],
+  "fresh_wheel_install": "passed CLI validation and all three MCP tools in new virtual environment",
+  "schema_files_in_wheel": 5,
+  "sdist_demo_and_application": "present"
+}

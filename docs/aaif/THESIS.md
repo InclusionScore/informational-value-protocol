@@ -1,0 +1,15 @@
+# Sandbox thesis: why IVP before adoption
+
+Agent workflows can transform human-authored material through many tools. Existing event logs may describe a tool call while losing the distinction between a human input, an agent transformation, a financial source figure and a later economic estimate. IVP proposes a narrow common payload to retain those distinctions without selecting a valuation theory or requiring a vendor's engine.
+
+Intended users are agent integrators, provenance providers, worker/creator representatives and independent economic analysts who need to exchange contribution records and compare claims. The initial use case is a human contribution passing through three local agent processes while two mock engines supply different, explicitly hypothetical assertions. This proves only that the initial interchange implementation runs. It is not adoption evidence or proof that the assertions are economically correct.
+
+Neutrality matters because an open record should be understandable when participants disagree about attribution, costs, compensation and ownership. A private engine may participate by exporting a versioned assertion without surrendering its methods. A consumer can trace the supplied lineage and inspect conflicting assertions, while independent review determines source validity and economic meaning. No new legal entitlement follows from a record.
+
+The initial implementation is intentionally offline and small: Python SDK, closed JSON schemas, local revision storage and a stdio MCP binding. Validation rejects dangling references, cycles, ambiguous money encodings and numeric gaps without reported matched compensation. It cannot authenticate contributors, establish ownership or confirm completeness. Those limitations are part of the proposal rather than hidden behind a demonstration.
+
+No external adopters, interest letters, TC sponsor or independent contributors are documented. The pre-adoption case is the interoperability need: records should remain portable before private formats harden. Existing CAX and sources-lib submissions were reviewed as examples of scoped interoperability proposals, not evidence of sponsorship or acceptance for IVP. IVP's differentiation is the explicit economic-assertion boundary alongside human/agent contribution lineage; mappings and overlap need community review.
+
+Growth would require two unaffiliated organizations using IVP in production, contribution activity across at least two organizations over six months, named committers and a growth plan accepted by a TC sponsor, with the foundation's approvals. We will seek an independent implementation, public conformance vectors and documented pilot failures before making stronger claims. If the need is better served as a profile of another project, the specification should converge rather than invent an unnecessary competing standard.
+
+Publication, permissive licensing, a confirmed maintaining team, name/rights clearance and legal willingness to transfer IVP-specific assets remain prerequisites. This private draft neither applies to AAIF nor accepts LF agreements.

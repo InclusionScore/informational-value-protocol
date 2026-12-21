@@ -1,0 +1,20 @@
+# INACTIVE TEMPLATE: rename only after owner approval and allowance review.
+name: IVP checks
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      # Pin reviewed action commit SHAs before activating this template.
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.lock
+      - run: python -m pip install --no-build-isolation .
+      - run: python -m unittest discover -s tests -v
+      - run: python demo/mcp_client.py
+      - run: python scripts/check_release.py
+      - run: python -m build --no-isolation

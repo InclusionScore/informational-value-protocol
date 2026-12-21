@@ -1,0 +1,9 @@
+# IVP governance proposal
+
+Preparation-stage project initiated at James Felton Keith's request for the Keith Institute. The authenticated repository hosting account is InclusionScore; this does not establish the contributing legal entity or IP ownership. James Felton Keith is the proposed owner/steward, subject to confirmation of the legal role. Development is currently agent-assisted. No independent maintainers, steering committee, sponsor or multi-organization community is claimed.
+
+Owner decisions reserved: public release, permissive licensing, IP/trademark transfer, legal agreements, expenditures and appointments. Technical proposals are recorded in issues/PRs after publication. Ordinary fixes require a maintainer review; normative changes receive7days public discussion and a documented rationale, with independent review sought. Where only one maintainer exists, record that limitation transparently. Financial assertions are not approved by votes on schema design.
+
+A new committer should demonstrate three reviewed contributions, reliable tests and constructive participation; nomination is discussed for14days, existing maintainers record the decision, and owner confirms security access. This is a proposed path, not evidence of current contributors. Conflicts are disclosed; maintainers recuse from their employer's commercial disputes. Escalate technical disagreement to a documented design discussion and request an independent reviewer. Governance changes use a14day proposal and owner approval before a committee exists.
+
+If AAIF admission is pursued, owner/legal review of LF technical charter, IP policy, trademarks and accounts is required. Nothing here accepts transfer or represents project admission. Do not transfer proprietary IVE, the media property, personal social accounts or unrelated marks as though they were IVP assets. Any future asset schedule must identify IVP-specific assets precisely.

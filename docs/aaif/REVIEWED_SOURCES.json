@@ -1,0 +1,32 @@
+{
+  "reviewed_at": "2026-12-21T15:34:52.972108+00:00",
+  "sources": [
+    {
+      "url": "https://aaif.io/submit-a-project",
+      "purpose": "Foundation submission guidance"
+    },
+    {
+      "url": "https://github.com/aaif/project-proposals/blob/main/.github/ISSUE_TEMPLATE/project-proposal.yml",
+      "git_blob_sha": "dad215d9ddf2ecc41a5480edd89b9ac063eeb9df",
+      "purpose": "Every application field and required legal checkbox"
+    },
+    {
+      "url": "https://github.com/aaif/technical-committee/blob/main/governance/project-lifecycle-policy.md",
+      "git_blob_sha": "04c1d0b2c01181a307666362a4b54d1cd8af82fd",
+      "purpose": "Sandbox/Growth requirements and review expectations"
+    },
+    {
+      "url": "https://github.com/aaif/technical-committee/blob/main/project_proposal_process.md",
+      "git_blob_sha": "9c2343335c4e3088f533e3039a4e3955403d82bf",
+      "purpose": "Intake, Q&A, votes, legal and onboarding gates"
+    },
+    {
+      "url": "https://github.com/aaif/project-proposals/issues/83",
+      "purpose": "CAX example; distinguish implementation and planned adoption"
+    },
+    {
+      "url": "https://github.com/aaif/project-proposals/issues/74",
+      "purpose": "sources-lib example; distinguish working code from planned integrations"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "protocol_version": "0.1",
+  "id": "urn:uuid:00000000-0000-4000-8000-000000000100",
+  "created_at": "2026-12-18T00:00:00Z",
+  "actors": [
+    {
+      "id": "urn:uuid:00000000-0000-4000-8000-000000000001",
+      "kind": "human",
+      "label": "Synthetic contributor",
+      "privacy": "contextual-pseudonym"
+    },
+    {
+      "id": "urn:uuid:00000000-0000-4000-8000-000000000002",
+      "kind": "agent",
+      "label": "collector",
+      "privacy": "public"
+    },
+    {
+      "id": "urn:uuid:00000000-0000-4000-8000-000000000003",
+      "kind": "agent",
+      "label": "analyst",
+      "privacy": "public"
+    },
+    {
+      "id": "urn:uuid:00000000-0000-4000-8000-000000000004",
+      "kind": "agent",
+      "label": "reviewer",
+      "privacy": "public"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "urn:uuid:00000000-0000-4000-8000-000000000010",
+      "label": "Synthetic human-authored context",
+      "derived_from": [],
+      "locator": "urn:ivp:synthetic:context"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "urn:uuid:00000000-0000-4000-8000-000000000020",
+      "actor_id": "urn:uuid:00000000-0000-4000-8000-000000000001",
+      "artifact_id": "urn:uuid:00000000-0000-4000-8000-000000000010",
+      "role": "provided-context",
+      "recorded_at": "2026-12-18T00:00:00Z",
+      "evidence_refs": [
+        "urn:uuid:00000000-0000-4000-8000-000000000010"
+      ],
+      "rights_status": "unknown"
+    }
+  ],
+  "assertions": []
+}
