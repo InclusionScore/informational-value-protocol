@@ -8,7 +8,7 @@ IVP exchanges records of human and agent contributions, artifact lineage and eco
 
 This project is independent of the proprietary Informational Value Engine (IVE) and the Your Data, Their Wealth publication. No shared source, database, authentication, hosting, credentials or datasets are required. No private engine integration has been made.
 
-IVP is **not an admitted AAIF project**. A Sandbox application is being finalized; see [admission readiness](docs/aaif/READINESS.md) for its actual submission status. Any future AAIF Sandbox status would not constitute an endorsement.
+IVP is **not an admitted AAIF project**. The [Sandbox proposal was submitted](https://github.com/aaif/project-proposals/issues/85) on December 21, 2026 and awaits foundation review; see [admission readiness](docs/aaif/READINESS.md) for its status. Any future AAIF Sandbox status would not constitute an endorsement.
 
 ## Run locally
 

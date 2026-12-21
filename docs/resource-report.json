@@ -29,5 +29,19 @@
       "CI job durations from API timestamps; runner billing not inferred from wall time.",
       "Initial empty workflow failure corrected; current run passes."
     ]
+  },
+  "aaif_submission": {
+    "submitted_at": "2026-12-21T16:21:28Z",
+    "application_url": "https://github.com/aaif/project-proposals/issues/85",
+    "local_tests": 75,
+    "local_test_wall_seconds": 0.752,
+    "ci_run": "https://github.com/InclusionScore/informational-value-protocol/actions/runs/50844759119",
+    "ci_python_versions": [
+      "3.11",
+      "3.12"
+    ],
+    "incremental_recurring_cost_usd": 0,
+    "purchases": [],
+    "new_services": []
   }
 }

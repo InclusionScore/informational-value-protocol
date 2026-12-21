@@ -1,6 +1,6 @@
-# AAIF Sandbox application — finalized for submission
+# AAIF Sandbox application — submitted
 
-Owner-confirmed entity, signatory and ongoing human-maintainer details recorded December 21, 2026. Public source, Apache-2.0 license, release and CI verified. This is an application, not foundation acceptance or an executed legal agreement.
+Public application: https://github.com/aaif/project-proposals/issues/85. Owner-confirmed entity, signatory and ongoing human-maintainer details recorded December 21, 2026. Public source, Apache-2.0 license, release and CI verified. This is an application, not foundation acceptance or an executed legal agreement.
 
 ## Project Name
 

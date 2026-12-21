@@ -1,6 +1,6 @@
-# Admission readiness — ready for Sandbox application intake
+# Admission readiness — Sandbox application submitted
 
-Updated December 21, 2026. Requested stage: **Sandbox**. Submission URL/status is recorded separately in SUBMISSION.json once GitHub confirms creation; readiness is not admission.
+Updated December 21, 2026. Requested stage: **Sandbox**. Submitted application: https://github.com/aaif/project-proposals/issues/85 (December 21, 2026). Exact body and unauthenticated public access verified; SUBMISSION.json records the submission. Submission is not admission.
 
 | Requirement | Evidence / status |
 |---|---|

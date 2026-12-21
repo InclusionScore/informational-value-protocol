@@ -1,0 +1,31 @@
+{
+  "status": "submitted-awaiting-foundation-review",
+  "application_url": "https://github.com/aaif/project-proposals/issues/85",
+  "repository": "aaif/project-proposals",
+  "issue_number": 85,
+  "submitted_at": "2026-12-21T16:21:28Z",
+  "submitted_by": "InclusionScore",
+  "requested_stage": "Sandbox",
+  "contributing_entity": "Keith Institute",
+  "human_maintainer": "James Felton Keith",
+  "signatory_details_source": "explicit owner confirmation; no independent corporate certification",
+  "application_body_sha256": "98d315b258e63cd6d69e8c2679696e82fe788f6d09a11f9aa28c941e18fca6f1",
+  "reviewed_commit": "025fb35038173814cfc814bab8726d51b05e73e1",
+  "verified_ci": "https://github.com/InclusionScore/informational-value-protocol/actions/runs/50844759119",
+  "tests_per_python_version": 75,
+  "python_versions": [
+    "3.11",
+    "3.12"
+  ],
+  "public_access_verified": true,
+  "labels_at_submission": [],
+  "label_note": "New requested on create; GitHub did not apply labels for the external submitter. No foundation triage/admission label claimed.",
+  "incremental_cost_usd": 0,
+  "remaining_foundation_steps": [
+    "AAIF intake and technical review",
+    "TC/GB votes",
+    "LF Legal verification and execution of contribution agreement/technical charter",
+    "Agreed IVP-only asset transfer and technical onboarding"
+  ],
+  "excluded_assets_document": "ASSET_SCOPE.md"
+}
