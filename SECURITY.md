@@ -4,7 +4,7 @@
 
 ## Reporting a vulnerability
 
-Use GitHub's private vulnerability reporting at https://github.com/InclusionScore/informational-value-protocol/security/advisories/new when available. If unavailable, email **jfk@jamesfeltonkeith.com** with subject `IVP security report`. This is the owner-approved application contact, not a separately provisioned mailbox. Human monitoring commitment is recorded in MAINTAINERS.md; no guaranteed response SLA is promised.
+Use GitHub's private vulnerability reporting at https://github.com/InclusionScore/informational-value-protocol/security/advisories/new when available. If unavailable, email **JFK@JamesFeltonKeith.com** with subject `IVP security report`. This is the owner-approved application contact, not a separately provisioned mailbox. James Felton Keith is the confirmed responsible human maintainer and oversees report triage with Codex assistance. His commitment is recorded in MAINTAINERS.md; no guaranteed response SLA is promised.
 
 Include the affected version, a minimal synthetic reproduction, impact and suggested mitigation. Do not send passwords, personal datasets or private IVE material. Avoid public disclosure of an unpatched vulnerability; coordinate disclosure with the steward. Supported reporting scope is the latest experimental IVP release and main branch. No bug bounty, payment or production support is offered.
 

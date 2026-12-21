@@ -1,6 +1,6 @@
-# AAIF project proposal — public application draft, NOT SUBMITTED
+# AAIF Sandbox application — finalized for submission
 
-All 27 official template fields are answered. Public Apache-2.0 release, CI and private security reporting are verified. Exact legal/signatory information and an explicit human-maintainer commitment remain required before filing.
+Owner-confirmed entity, signatory and ongoing human-maintainer details recorded December 21, 2026. Public source, Apache-2.0 license, release and CI verified. This is an application, not foundation acceptance or an executed legal agreement.
 
 ## Project Name
 
@@ -12,7 +12,7 @@ IVP is a new experimental interchange protocol for human/agent informational con
 
 ## Preferred Lifecycle Stage
 
-Sandbox. Requested by Keith Institute; no admission or endorsement claimed.
+Sandbox
 
 ## Alignment with AAIF Mission
 
@@ -44,7 +44,7 @@ Founding stewardship by James Felton Keith for Keith Institute; public issue/PR 
 
 ## CI/CD & Release Workflow
 
-Public GitHub Actions runs on main pushes, pull requests and manual dispatch: pinned official action SHAs, Linux/Python3.11 and3.12, read-only token, no secrets/deployment, ten-minute job timeouts and seven-day artifacts. Both jobs pass the 75-test suite, deterministic three-process fixture comparison, independent stdio MCP tool smoke test, static release checks and wheel/sdist build. Verified run: https://github.com/InclusionScore/informational-value-protocol/actions/runs/50841130013. Local fresh-wheel CLI/MCP smoke tests also pass. Releases use annotated experimental tags with wheel/sdist/checksums; no PyPI upload or automatic deployment. https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/RELEASE.md
+Public GitHub Actions runs on main pushes, pull requests and manual dispatch: pinned official action SHAs, Linux/Python3.11 and3.12, read-only token, no secrets/deployment, ten-minute job timeouts and seven-day artifacts. Both jobs pass the 75-test suite, deterministic three-process fixture comparison, independent stdio MCP tool smoke test, static release checks and wheel/sdist build. Verified run: https://github.com/InclusionScore/informational-value-protocol/actions/runs/50841406951. Local fresh-wheel CLI/MCP smoke tests also pass. Releases use annotated experimental tags with wheel/sdist/checksums; no PyPI upload or automatic deployment. https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/RELEASE.md Published experimental release: https://github.com/InclusionScore/informational-value-protocol/releases/tag/v0.1.0a1; CI-built wheel/sdist and SHA256SUMS are attached.
 
 ## Public-Facing Contribution Process for Specifications
 
@@ -60,15 +60,15 @@ Runtime: Python standard library (PSF license), jsonschema4.25.1 (MIT), attrs (M
 
 ## Maintainers & Contributors
 
-Founding steward and application contact: James Felton Keith, Keith Institute. Repository administrative account: @InclusionScore; initial commits and release engineering are agent-assisted under owner direction, not independent human adoption. Explicit ongoing human technical-maintainer/security-monitoring commitment is pending confirmation before submission. No additional maintainers, unaffiliated contributors or sponsor are claimed. https://github.com/InclusionScore/informational-value-protocol/blob/main/MAINTAINERS.md; https://github.com/InclusionScore/informational-value-protocol/commits/main
+Founding human maintainer and steward: James Felton Keith, Keith Institute; GitHub administrative identity @InclusionScore; contact JFK@JamesFeltonKeith.com. He explicitly confirmed ongoing human maintainership on December 21, 2026, with responsibility for technical maintenance, security-report triage, testing, documentation, contribution/release review and AAIF responses. Codex assists under his human oversight. Initial implementation and commits are agent-assisted under his direction; this is not independent adoption or external human review. Documented intent to grow contributors through public issues/PRs, conformance cases and the committer process. No additional maintainers, unaffiliated contributors or TC sponsor claimed. https://github.com/InclusionScore/informational-value-protocol/blob/main/MAINTAINERS.md; https://github.com/InclusionScore/informational-value-protocol/commits/main
 
 ## Leadership Team & Decision Process
 
-James Felton Keith is the owner-designated founding steward and application contact for Keith Institute. Technical changes follow public issues/PRs and documented rationale; owner reserves legal, expenditure, appointment/access and material licensing decisions. No TSC or independent committee is claimed. Exact corporate signing title/authority remains a required pre-submission verification.
+James Felton Keith is the founding steward, ongoing human maintainer, application contact and owner-confirmed authorized signatory for Keith Institute. Technical changes follow public issues/PRs and documented rationale; the steward retains human oversight and legal, expenditure, appointment/access and material licensing decisions. Codex supports the work without independent governance authority. No TSC or independent committee is claimed. Entity details and signing authority are attested by the authorized signatory for application intake; execution-ready legal verification remains with LF Legal.
 
 ## Lifecycle Stage Evidence
 
-https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/aaif/THESIS.md provides the Sandbox pre-adoption case and intended users; https://github.com/InclusionScore/informational-value-protocol/blob/main/ROADMAP.md sets 12-month milestones. Working implementation, tests and synthetic demo exist; Apache-2.0/public release authorized. Human-maintainer commitment and legal/signatory details are being verified before submission. No unaffiliated production adoption or Growth-stage multi-organization history is claimed. TC/GB votes, legal execution and onboarding are admission steps not yet completed.
+https://github.com/InclusionScore/informational-value-protocol/blob/main/docs/aaif/THESIS.md provides the Sandbox pre-adoption case, intended users and Growth criteria; https://github.com/InclusionScore/informational-value-protocol/blob/main/ROADMAP.md sets 6–12-month milestones. A public Apache-2.0 working implementation and experimental release exist; all 75 tests, deterministic demo, MCP smoke tests and packaging checks pass on Linux/Python3.11 and3.12 (https://github.com/InclusionScore/informational-value-protocol/actions/runs/50841406951). James Felton Keith explicitly commits to ongoing human maintainership and growing the contributor base. The authorized signatory approves IVP-only asset transfer upon acceptance and LF charter adoption in principle. No unaffiliated production adoption or Growth-stage multi-organization history is claimed. TC/GB votes, execution of contribution/charter agreements and onboarding remain foundation admission steps after intake.
 
 ## Security
 
@@ -102,13 +102,19 @@ Local reference implementation; free public GitHub repository/issues and bounded
 
 ## Additional Information
 
-New experimental engine-neutral project, no AAIF acceptance/donation announced. Initial implementation is agent-assisted and uses synthetic data only. Proprietary IVE algorithms, calibrations, datasets, private research and unrelated IP are absent. Validation tests declared structure, not economic truth, ownership or entitlement. Newly authored IVP public Apache-2.0 release approved by the owner; public CI and private vulnerability reporting are verified. Legal/signatory and human-maintainer facts still require confirmation before filing. No external adoption, OpenSSF badge, independent audit or paid support claimed.
+New experimental engine-neutral project; no AAIF acceptance, donation, sponsorship or independent audit announced. The implementation is agent-assisted under the confirmed human maintainer and uses synthetic data only. No proprietary IVE algorithms, calibration, private research, datasets, credentials, preexisting Keith Institute IP or InclusionScore assets are included. Structural validation is not economic truth, ownership or entitlement. Public release, permissive license, public CI, contribution workflow and private vulnerability reporting are verified. Current entity/signatory facts are supplied and confirmed by James Felton Keith for this application; no independent incorporation, tax-status, trademark-clearance or legal-opinion certification is asserted. Historical similarly named charity listings are not used to infer this contributing corporation’s tax status or authority. Final LF agreements and exact IVP-only asset schedule remain subject to LF Legal review. Additional recurring cost is $0; no paid service or membership requested.
 
 ## Application contact name(s) and email(s)
 
-James Felton Keith — jfk@jamesfeltonkeith.com; founding steward and application contact, Keith Institute. Contact disclosure expressly authorized by the owner.
+James Felton Keith — JFK@JamesFeltonKeith.com. Founding steward, founding and ongoing human maintainer, and application contact for Keith Institute. Public disclosure authorized by the owner.
 
 ## Contributing or sponsoring entity signatory information
 
-Contributing organization: Keith Institute. REQUIRED BEFORE SUBMISSION: owner confirmation of exact legal name, business address approved for public disclosure, entity type/jurisdiction, authorized signatory title/authority and rights to newly authored IVP. James Felton Keith is designated application contact; that alone does not verify corporate execution authority. Email: jfk@jamesfeltonkeith.com. No historical third-party address or legal status is asserted as current.
+If an organization:
+
+| Name | Address | Type (e.g., Delaware corporation) | Signatory name and title | Email address |
+|---|---|---|---|---|
+| Keith Institute | 650 Lenox Ave, STE 5K, New York, NY 10037, USA | Michigan corporation (C-Corp), United States | James Felton Keith — Authorized signatory; Founding steward and human maintainer | JFK@JamesFeltonKeith.com |
+
+Exact entity name, type/jurisdiction, business address, authorized signatory and contact above were explicitly supplied and confirmed by James Felton Keith for this public application. No unprovided officer title, registration number or tax identifier is inferred. The owner authorizes Apache-2.0 for newly authored IVP and confirms continuing IVP-specific contribution authorization. No contribution agreement has been executed; LF Legal verifies final authority, documents and asset schedule before execution. This application does not sign any agreement on his behalf.
 

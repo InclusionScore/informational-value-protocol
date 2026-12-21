@@ -30,5 +30,8 @@
     }
   ],
   "rechecked_at": "2026-12-21T16:04:12.814974+00:00",
-  "recheck_result": "Current official template and policies re-read; existing field set retained; exact legal/signatory and active maintainer facts required. No proposal created."
+  "recheck_result": "Current official template and policies re-read; existing field set retained; exact legal/signatory and active maintainer facts required. No proposal created.",
+  "final_submission_recheck_at": "2026-12-21T16:20:42.749992+00:00",
+  "final_template_blob_sha": "dad215d9ddf2ecc41a5480edd89b9ac063eeb9df",
+  "final_template_field_count": 27
 }
